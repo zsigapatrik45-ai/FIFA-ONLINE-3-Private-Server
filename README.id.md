@@ -1,6 +1,20 @@
-[![SEASON UPGRADE 25, 26, WC18, SERIE A](docs/season-upgrade-25-26-wc18.svg)](https://www.mediafire.com/file/ettm1y9u3s0r3t2/FO3ID-Season-25-26-LIVE-WC18-SerieA-client.zip/file)
-
 # FO3ID Private Server
+
+Local private server for FIFA Online 3 Indonesia (Garena): Python backend, single-player modes, shop, admin page. No game files included
+
+## Table of contents
+
+- [Yang sudah jalan](#yang-sudah-jalan)
+- [Kebutuhan](#kebutuhan)
+- [Pemasangan](#pemasangan)
+- [File](#file)
+- [Tes](#tes)
+- [Kontributor](#kontributor)
+- [Lisensi](#lisensi)
+
+---
+
+[![SEASON UPGRADE 25, 26, WC18, SERIE A](docs/season-upgrade-25-26-wc18.svg)](https://www.mediafire.com/file/ettm1y9u3s0r3t2/FO3ID-Season-25-26-LIVE-WC18-SerieA-client.zip/file)
 
 [English](README.md) | **Bahasa Indonesia** | [简体中文](README.zh-CN.md) | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md) | [한국어](README.ko.md)
 
@@ -614,3 +628,11 @@ pada akun baru. Butuh `gamedata/fifadb.sqlite`.
 
 [GNU GPL v3](LICENSE) untuk kode dan dokumentasi di repositori ini. FIFA Online 3, client, data,
 aset, dan musiknya milik pemiliknya masing-masing dan tidak termasuk.
+
+## Contributing
+
+Open an issue before a large change.
+
+## License
+
+`GPL-3.0` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
